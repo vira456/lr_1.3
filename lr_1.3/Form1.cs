@@ -6,5 +6,10 @@ namespace lr_1._3
         {
             InitializeComponent();
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            //bf5rfbb5rbcbrbrdc
+        }
     }
 }
