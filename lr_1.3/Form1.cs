@@ -10,6 +10,11 @@ namespace lr_1._3
         private void Form1_Load(object sender, EventArgs e)
         {
             //bf5rfbb5rbcbrbrdc
+            //kfdgjhgajlhg
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            this.Close();        }
     }
 }
